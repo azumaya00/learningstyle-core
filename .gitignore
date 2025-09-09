@@ -6,3 +6,4 @@
 # allow core data jsons
 !src/data/
 !src/data/*.json
+!tsconfig.json

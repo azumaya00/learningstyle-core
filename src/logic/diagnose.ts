@@ -3,7 +3,7 @@
  * UI非依存でVueやGatsbyから利用可能
  */
 
-import weightsJson from '../data/weights.json' assert { type: 'json' };
+import weightsJson from '../data/weights.js';
 
 export interface Answer {
   questionIndex: number;

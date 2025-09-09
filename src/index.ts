@@ -6,11 +6,11 @@
 
 // 診断ロジック
 export { diagnose } from './logic/diagnose.js';
-export type { Answer, DiagnoseResult, ScoreMap } from './logic/diagnose.js';
+export { Answer, DiagnoseResult, ScoreMap } from './logic/diagnose.js';
 
 // データ
-export { default as weights } from './data/weights.json' assert { type: 'json' };
-export { default as questionMeta } from './data/questions.meta.json' assert { type: 'json' };
+export { default as weights } from './data/weights.js';
+export { default as questionMeta } from './data/questions.meta.js';
 
 // 型定義
 export interface QuestionMeta {

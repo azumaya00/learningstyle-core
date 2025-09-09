@@ -1,5 +1,9 @@
 [
   {
+    "id": 0,
+    "category": "visual"
+  },
+  {
     "id": 1,
     "category": "visual"
   },
@@ -29,7 +33,7 @@
   },
   {
     "id": 8,
-    "category": "visual"
+    "category": "auditory"
   },
   {
     "id": 9,
@@ -61,7 +65,7 @@
   },
   {
     "id": 16,
-    "category": "auditory"
+    "category": "tactile"
   },
   {
     "id": 17,
@@ -89,10 +93,6 @@
   },
   {
     "id": 23,
-    "category": "tactile"
-  },
-  {
-    "id": 24,
     "category": "tactile"
   }
 ]

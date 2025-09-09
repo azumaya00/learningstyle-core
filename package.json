@@ -1,6 +1,6 @@
 {
   "name": "@azumaya00/learningstyle-core",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Learning style diagnosis core library - UI independent TypeScript library for Vue and Gatsby",
   "type": "module",
   "main": "dist/index.js",

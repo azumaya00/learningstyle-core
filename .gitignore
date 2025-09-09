@@ -1,0 +1,8 @@
+*.json
+# ビルド成果物
+/dist
+
+
+# allow core data jsons
+!src/data/
+!src/data/*.json

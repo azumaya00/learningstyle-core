@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "category": "visual"
+  },
+  {
+    "id": 2,
+    "category": "visual"
+  },
+  {
+    "id": 3,
+    "category": "visual"
+  },
+  {
+    "id": 4,
+    "category": "visual"
+  },
+  {
+    "id": 5,
+    "category": "visual"
+  },
+  {
+    "id": 6,
+    "category": "visual"
+  },
+  {
+    "id": 7,
+    "category": "visual"
+  },
+  {
+    "id": 8,
+    "category": "visual"
+  },
+  {
+    "id": 9,
+    "category": "auditory"
+  },
+  {
+    "id": 10,
+    "category": "auditory"
+  },
+  {
+    "id": 11,
+    "category": "auditory"
+  },
+  {
+    "id": 12,
+    "category": "auditory"
+  },
+  {
+    "id": 13,
+    "category": "auditory"
+  },
+  {
+    "id": 14,
+    "category": "auditory"
+  },
+  {
+    "id": 15,
+    "category": "auditory"
+  },
+  {
+    "id": 16,
+    "category": "auditory"
+  },
+  {
+    "id": 17,
+    "category": "tactile"
+  },
+  {
+    "id": 18,
+    "category": "tactile"
+  },
+  {
+    "id": 19,
+    "category": "tactile"
+  },
+  {
+    "id": 20,
+    "category": "tactile"
+  },
+  {
+    "id": 21,
+    "category": "tactile"
+  },
+  {
+    "id": 22,
+    "category": "tactile"
+  },
+  {
+    "id": 23,
+    "category": "tactile"
+  },
+  {
+    "id": 24,
+    "category": "tactile"
+  }
+]

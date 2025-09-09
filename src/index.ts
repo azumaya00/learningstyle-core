@@ -5,17 +5,16 @@
  */
 
 // 診断ロジック
-export type { Answer, ScoreMap, DiagnoseResult } from './logic/diagnose.js';
 export { diagnose } from './logic/diagnose.js';
+export type { Answer, DiagnoseResult, ScoreMap } from './logic/diagnose.js';
 
 // データ
 export { default as weights } from './data/weights.json' assert { type: 'json' };
-export { default as steps } from './data/steps.json' assert { type: 'json' };
+export { default as questionMeta } from './data/questions.meta.json' assert { type: 'json' };
 
 // 型定義
-export interface Step {
+export interface QuestionMeta {
   id: number;
-  text: string;
   category: 'visual' | 'auditory' | 'tactile';
 }
 

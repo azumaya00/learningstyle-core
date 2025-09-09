@@ -1,0 +1,35 @@
+{
+  "name": "@azumaya00/learningstyle-core",
+  "version": "0.1.0",
+  "description": "Learning style diagnosis core library - UI independent TypeScript library for Vue and Gatsby",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rie/learningstyle-core.git"
+  },
+  "keywords": [
+    "learning-style",
+    "diagnosis",
+    "education",
+    "typescript",
+    "vue",
+    "gatsby"
+  ],
+  "author": "rie",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

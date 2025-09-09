@@ -26,7 +26,7 @@ npm install @azumaya00/learningstyle-core
 ### 基本的な使用例
 
 ```typescript
-import { diagnose, steps, type Answer } from '@azumaya00/learningstyle-core';
+import { diagnose, questionMeta, type Answer } from '@azumaya00/learningstyle-core';
 
 // 回答データの準備
 const answers: Answer[] = [
@@ -67,7 +67,7 @@ export default {
 ### Gatsbyでの使用例
 
 ```typescript
-import { diagnose, steps, type Answer } from '@azumaya00/learningstyle-core';
+import { diagnose, questionMeta, type Answer } from '@azumaya00/learningstyle-core';
 
 // 診断ロジック
 const processAnswers = (answers: Answer[]) => {
@@ -112,17 +112,18 @@ interface DiagnoseResult {
 }
 ```
 
-### `steps`
+### `questionMeta`
 
-質問データの配列。各質問には以下の情報が含まれます：
+質問のメタデータ配列。各質問には以下の情報が含まれます：
 
 ```typescript
-interface Step {
+interface QuestionMeta {
   id: number;
-  text: string;
   category: 'visual' | 'auditory' | 'tactile';
 }
 ```
+
+**注意**: 質問文（text）はUI側で管理されます。このライブラリは診断ロジックのみを提供します。
 
 ## 診断ロジック
 
